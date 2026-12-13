@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/muratcanozdemir/terraform-provider-sonarqube/compare/v1.1.1...v1.1.2) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update Go to 1.26.12 and golang.org/x/net to 0.65.0 ([f417807](https://github.com/muratcanozdemir/terraform-provider-sonarqube/commit/f41780711f665a95257d47239e90df566123e485))
+
 ## [1.1.1](https://github.com/muratcanozdemir/terraform-provider-sonarqube/compare/v1.1.0...v1.1.1) (2026-11-24)
 
 
